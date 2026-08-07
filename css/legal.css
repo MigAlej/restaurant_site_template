@@ -1,0 +1,62 @@
+/* ============================================================
+   LEGAL pages css
+   ============================================================ */
+
+.legal-page { background: var(--c-surface); }
+
+.legal {
+  max-width: var(--container-text);
+  padding-block: var(--sp-7) var(--sp-9);
+}
+
+.legal__back {
+  display: inline-block;
+  margin-bottom: var(--sp-6);
+  font-size: var(--fs-sm);
+  font-weight: 600;
+  text-decoration: none;
+}
+.legal__back:hover { text-decoration: underline; }
+
+.legal h1 { margin-bottom: var(--sp-5); }
+
+.legal h2 {
+  margin-top: var(--sp-7);
+  margin-bottom: var(--sp-3);
+  font-size: var(--fs-xl);
+}
+
+.legal p, .legal ul { margin-top: var(--sp-4); }
+
+.legal ul { padding-left: 1.2em; }
+.legal li + li { margin-top: var(--sp-2); }
+
+.legal code {
+  padding: 0.1em 0.4em;
+  border-radius: var(--radius-sm);
+  background: var(--c-surface-alt);
+  font-size: 0.9em;
+}
+
+.legal-table {
+  width: 100%;
+  margin-top: var(--sp-5);
+  border-collapse: collapse;
+  font-size: var(--fs-sm);
+}
+.legal-table th,
+.legal-table td {
+  padding: var(--sp-3);
+  border: 1px solid var(--c-line);
+  text-align: left;
+  vertical-align: top;
+}
+.legal-table th { background: var(--c-surface-alt); font-weight: 600; }
+
+.legal__meta {
+  margin-top: var(--sp-8);
+  padding-top: var(--sp-5);
+  border-top: 1px solid var(--c-line);
+  font-size: var(--fs-sm);
+  color: var(--c-text-muted);
+}

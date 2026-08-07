@@ -1,0 +1,51 @@
+{
+  "nombre": "Taberna La Espiga",
+  "claim": "Cocina de siempre, producto de mercado",
+  "descripcionCorta": "Un bar de barrio en el centro de Valladolid donde se come como en casa. Tapas, raciones y menú del día desde 1987.",
+  "anioFundacion": 1987,
+  "telefono": "+34983000000",
+  "telefonoVisible": "983 00 00 00",
+  "whatsapp": "34600000000",
+  "email": "hola@tabernalaespiga.es",
+  "direccion": {
+    "calle": "Calle de la Platería, 14",
+    "codigoPostal": "47001",
+    "ciudad": "Valladolid",
+    "provincia": "Valladolid",
+    "pais": "ES",
+    "lat": 41.6520,
+    "lng": -4.7245,
+    "mapaEmbed": "https://www.openstreetmap.org/export/embed.html?bbox=-4.7305%2C41.6490%2C-4.7185%2C41.6550&layer=mapnik&marker=41.6520%2C-4.7245",
+    "mapaEnlace": "https://www.google.com/maps/search/?api=1&query=41.6520,-4.7245"
+  },
+  "redes": {
+    "instagram": "https://instagram.com/",
+    "facebook": "https://facebook.com/",
+    "tripadvisor": ""
+  },
+  "horario": {
+    "1": { "nombre": "Lunes", "tramos": [] },
+    "2": { "nombre": "Martes", "tramos": [["12:30", "16:30"], ["19:30", "23:30"]] },
+    "3": { "nombre": "Miércoles", "tramos": [["12:30", "16:30"], ["19:30", "23:30"]] },
+    "4": { "nombre": "Jueves", "tramos": [["12:30", "16:30"], ["19:30", "23:30"]] },
+    "5": { "nombre": "Viernes", "tramos": [["12:30", "16:30"], ["19:30", "00:30"]] },
+    "6": { "nombre": "Sábado", "tramos": [["12:30", "17:00"], ["19:30", "00:30"]] },
+    "0": { "nombre": "Domingo", "tramos": [["12:30", "17:00"]] }
+  },
+  "avisoHorario": "Cerramos los lunes y la segunda quincena de agosto.",
+  "servicios": [
+    { "icono": "terraza", "titulo": "Terraza", "texto": "20 mesas en la plaza, con calefacción en invierno." },
+    { "icono": "grupos", "titulo": "Grupos y celebraciones", "texto": "Menús cerrados para grupos de 10 a 40 personas." },
+    { "icono": "llevar", "titulo": "Comida para llevar", "texto": "Encarga por teléfono y recoge en barra." },
+    { "icono": "accesible", "titulo": "Accesible", "texto": "Entrada sin escalones y aseo adaptado." }
+  ],
+  "resenas": [
+    { "texto": "Las croquetas son las mejores de Valladolid, sin discusión. Y el trato, de diez.", "autor": "Marta G.", "fuente": "Google", "estrellas": 5 },
+    { "texto": "Vamos casi todas las semanas a por el menú del día. Casero, abundante y a buen precio.", "autor": "Javier R.", "fuente": "Google", "estrellas": 5 },
+    { "texto": "Un bar de los de toda la vida, con la cocina muy cuidada. La terraza en primavera es un acierto.", "autor": "Lucía F.", "fuente": "TripAdvisor", "estrellas": 4 }
+  ],
+  "legal": {
+    "razonSocial": "Taberna La Espiga S.L.",
+    "nif": "B00000000"
+  }
+}

@@ -1,0 +1,20 @@
+# OS
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+.DS_Store
+
+# Editors
+.vscode/*
+!.vscode/extensions.json
+.idea/
+.claude/
+
+# Working files
+*.log
+*.tmp
+/tmp/
+/scratch/
+
+# Original client assets before optimising (suelen pesar mucho)
+images/_originales/

@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 1000" width="1600" height="1000" role="img" aria-label="Foto principal">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#2B2320"/>
+      <stop offset="1" stop-color="#4A342A"/>
+    </linearGradient>
+    <radialGradient id="glow" cx="0.5" cy="0.35" r="0.7">
+      <stop offset="0" stop-color="#FFFFFF" stop-opacity="0.14"/>
+      <stop offset="1" stop-color="#FFFFFF" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <rect width="1600" height="1000" fill="url(#bg)"/>
+  <rect width="1600" height="1000" fill="url(#glow)"/>
+  <g fill="none" stroke="#F6F0E7" stroke-opacity="0.18" stroke-width="1.5">
+    <circle cx="800" cy="395" r="71"/>
+    <path d="M 701 478 h 198"/>
+  </g>
+  <text x="800" y="556" fill="#F6F0E7" fill-opacity="0.85"
+        font-family="Georgia, serif" font-size="62" text-anchor="middle">Foto principal</text>
+  <text x="800" y="630" fill="#F6F0E7" fill-opacity="0.45"
+        font-family="Helvetica, Arial, sans-serif" font-size="31" letter-spacing="2"
+        text-anchor="middle">SUSTITUIR - 1600 x 1000</text>
+</svg>

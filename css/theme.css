@@ -1,0 +1,81 @@
+/* ============================================================
+   THEME 
+   ============================================================ */
+
+:root {
+  /* ---------- Brand colours ---------------------------------
+     Base palette: warm cream + charcoal, terracotta accent.
+     Keep the light/dark contrast pairs intact when swapping. */
+  --c-bg:           #FAF6F0;  /* page background, warm off-white */
+  --c-surface:      #FFFFFF;  /* cards, elevated blocks          */
+  --c-surface-alt:  #F2EBE0;  /* alternating section background  */
+  --c-ink:          #1E1B17;  /* headings, dark sections         */
+  --c-ink-soft:     #2C2823;  /* dark section background         */
+  --c-text:         #3A342D;  /* body copy on light              */
+  --c-text-muted:   #736A5F;  /* secondary copy, captions        */
+  --c-line:         #E2D9CB;  /* hairlines, borders              */
+
+  --c-accent:       #C0522E;  /* terracotta — CTAs, links, marks */
+  --c-accent-dark:  #9E3F21;  /* accent hover / pressed          */
+  --c-accent-soft:  #F6E7DF;  /* accent tint background          */
+  --c-gold:         #C79A3F;  /* stars, small flourishes         */
+  --c-green:        #4C7A4A;  /* "open now" state                */
+  --c-red:          #B23B34;  /* "closed now" state              */
+
+  /* On-dark variants */
+  --c-on-dark:      #F6F0E7;
+  --c-on-dark-muted:#B3A897;
+
+  /* ---------- Typography ------------------------------------*/
+  --font-display: "Fraunces", Georgia, "Times New Roman", serif;
+  --font-body:    "Inter", system-ui, -apple-system, "Segoe UI", sans-serif;
+
+  /* Fluid type scale — clamp(min, preferred, max) */
+  --fs-xs:   0.8125rem;
+  --fs-sm:   0.9375rem;
+  --fs-base: clamp(1rem, 0.97rem + 0.15vw, 1.0625rem);
+  --fs-lg:   clamp(1.125rem, 1.06rem + 0.3vw, 1.25rem);
+  --fs-xl:   clamp(1.375rem, 1.24rem + 0.6vw, 1.75rem);
+  --fs-2xl:  clamp(1.75rem, 1.5rem + 1.2vw, 2.5rem);
+  --fs-3xl:  clamp(2.25rem, 1.7rem + 2.6vw, 4rem);
+  --fs-hero: clamp(2.75rem, 1.8rem + 4.4vw, 5.5rem);
+
+  --lh-tight: 1.1;
+  --lh-snug:  1.3;
+  --lh-body:  1.65;
+  --tracking-wide: 0.14em;
+
+  /* ---------- Spacing scale --------------------------------- */
+  --sp-1: 0.25rem;
+  --sp-2: 0.5rem;
+  --sp-3: 0.75rem;
+  --sp-4: 1rem;
+  --sp-5: 1.5rem;
+  --sp-6: 2rem;
+  --sp-7: 3rem;
+  --sp-8: 4rem;
+  --sp-9: 6rem;
+  --section-y: clamp(3.5rem, 2rem + 6vw, 7rem);  /* vertical rhythm between sections */
+
+  /* ---------- Shape & depth --------------------------------- */
+  --radius-sm: 4px;
+  --radius:    8px;
+  --radius-lg: 16px;
+  --radius-pill: 999px;
+
+  --shadow-sm: 0 1px 2px rgba(30, 27, 23, 0.06), 0 1px 3px rgba(30, 27, 23, 0.04);
+  --shadow:    0 4px 12px rgba(30, 27, 23, 0.08), 0 1px 3px rgba(30, 27, 23, 0.05);
+  --shadow-lg: 0 18px 40px rgba(30, 27, 23, 0.14);
+
+  /* ---------- Layout ---------------------------------------- */
+  --container:      1180px;
+  --container-text: 68ch;
+  --gutter: clamp(1.25rem, 4vw, 3rem);
+  --header-h: 72px;
+
+  /* ---------- Motion ---------------------------------------- */
+  --ease: cubic-bezier(0.22, 0.61, 0.36, 1);
+  --t-fast: 140ms;
+  --t-base: 260ms;
+  --t-slow: 520ms;
+}

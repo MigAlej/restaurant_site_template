@@ -1,0 +1,70 @@
+{
+  "menuDelDia": {
+    "activo": true,
+    "precio": 15.5,
+    "descripcion": "Primero, segundo, pan, bebida y postre o café. De martes a viernes, mediodía.",
+    "nota": "El menú cambia cada día. Llámanos o míralo en nuestro Instagram."
+  },
+  "avisoAlergenos": "Informa al personal de cualquier alergia o intolerancia. Disponemos de la información de alérgenos de todos nuestros platos.",
+  "categorias": [
+    {
+      "id": "tapas",
+      "nombre": "Tapas y pinchos",
+      "descripcion": "Para picar en barra, como debe ser.",
+      "platos": [
+        { "nombre": "Croquetas de jamón ibérico", "descripcion": "Seis unidades, masa cremosa hecha cada mañana.", "precio": 9.5, "destacado": true, "alergenos": ["gluten", "lacteos"] },
+        { "nombre": "Tortilla de patata jugosa", "descripcion": "Con o sin cebolla, tú decides.", "precio": 3.2, "unidad": "pincho", "alergenos": ["huevo"] },
+        { "nombre": "Pimientos de Padrón", "descripcion": "Con sal gorda y aceite de oliva virgen extra.", "precio": 7.0, "vegetariano": true },
+        { "nombre": "Zamburiñas a la plancha", "descripcion": "Con ajo, perejil y un toque de pimentón.", "precio": 12.0, "alergenos": ["moluscos"] },
+        { "nombre": "Bravas de la casa", "descripcion": "Salsa picante propia y alioli suave.", "precio": 6.5, "vegetariano": true, "alergenos": ["huevo"] }
+      ]
+    },
+    {
+      "id": "raciones",
+      "nombre": "Raciones",
+      "descripcion": "Para compartir en mesa.",
+      "platos": [
+        { "nombre": "Jamón ibérico de bellota", "descripcion": "Cortado a cuchillo, 100 g.", "precio": 22.0, "destacado": true },
+        { "nombre": "Pulpo a la brasa", "descripcion": "Sobre parmentier de patata y pimentón de la Vera.", "precio": 19.5, "destacado": true, "alergenos": ["moluscos"] },
+        { "nombre": "Ensaladilla rusa", "descripcion": "Con ventresca de bonito y aceitunas.", "precio": 11.0, "alergenos": ["huevo", "pescado"] },
+        { "nombre": "Morcilla de Burgos con manzana", "descripcion": "A la plancha, con compota templada.", "precio": 10.5 },
+        { "nombre": "Tabla de quesos castellanos", "descripcion": "Selección de tres quesos con membrillo y nueces.", "precio": 16.0, "vegetariano": true, "alergenos": ["lacteos", "frutos-secos"] }
+      ]
+    },
+    {
+      "id": "principales",
+      "nombre": "Cocina",
+      "descripcion": "Guisos y asados de cuchara y cuchillo.",
+      "platos": [
+        { "nombre": "Lechazo asado al horno de leña", "descripcion": "Cuarto de lechazo con ensalada de la huerta. Encargar con 24 h.", "precio": 28.0, "destacado": true },
+        { "nombre": "Bacalao al pil-pil", "descripcion": "Lomo desalado en casa, con su emulsión.", "precio": 21.0, "alergenos": ["pescado"] },
+        { "nombre": "Callos a la madrileña", "descripcion": "Guiso lento, receta de la abuela Nuria.", "precio": 14.5, "alergenos": ["gluten"] },
+        { "nombre": "Solomillo de vaca a la parrilla", "descripcion": "Con pimientos asados y patatas panadera.", "precio": 24.0 },
+        { "nombre": "Risotto de setas de temporada", "descripcion": "Con aceite de trufa y parmesano.", "precio": 15.0, "vegetariano": true, "alergenos": ["lacteos"] }
+      ]
+    },
+    {
+      "id": "postres",
+      "nombre": "Postres",
+      "descripcion": "Todos caseros.",
+      "platos": [
+        { "nombre": "Torrija caramelizada", "descripcion": "Con helado de canela.", "precio": 6.5, "destacado": true, "alergenos": ["gluten", "lacteos", "huevo"] },
+        { "nombre": "Tarta de queso al horno", "descripcion": "Cremosa por dentro, tostada por fuera.", "precio": 6.0, "alergenos": ["lacteos", "huevo"] },
+        { "nombre": "Arroz con leche requemado", "descripcion": "Con canela de Ceilán.", "precio": 5.5, "alergenos": ["lacteos"] },
+        { "nombre": "Flan de huevo de la casa", "descripcion": "Con nata montada al momento.", "precio": 5.0, "alergenos": ["lacteos", "huevo"] }
+      ]
+    },
+    {
+      "id": "bebidas",
+      "nombre": "Bebidas",
+      "descripcion": "Carta corta de vinos de la tierra.",
+      "platos": [
+        { "nombre": "Ribera del Duero D.O. (copa)", "descripcion": "Tinto joven de la casa.", "precio": 3.0, "alergenos": ["sulfitos"] },
+        { "nombre": "Rueda Verdejo D.O. (copa)", "descripcion": "Blanco fresco y aromático.", "precio": 2.8, "alergenos": ["sulfitos"] },
+        { "nombre": "Caña de barril", "descripcion": "Tirada como toca.", "precio": 1.8, "alergenos": ["gluten"] },
+        { "nombre": "Vermú de grifo", "descripcion": "Con su naranja y su aceituna.", "precio": 3.2, "alergenos": ["sulfitos"] },
+        { "nombre": "Refrescos y aguas", "descripcion": "Consulta disponibilidad.", "precio": 2.2 }
+      ]
+    }
+  ]
+}
